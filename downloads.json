@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "items": [
+    { "id": "mac-arm64", "os": "mac", "arch": "arm64", "url": "https://aloboss.app/download/AloBoss_{version}_aarch64.dmg", "published": false },
+    { "id": "mac-x64", "os": "mac", "arch": "x64", "url": "https://github.com/AloBoss-AI/website/releases/latest/download/AloBoss_{version}_x64.dmg", "published": false },
+    { "id": "win-x64", "os": "win", "arch": "x64", "url": "https://aloboss.app/download/AloBoss_{version}_x64-setup.exe", "published": false },
+    { "id": "linux-deb", "os": "linux", "arch": "x64", "url": "https://aloboss.app/download/AloBoss_{version}_amd64.deb", "published": false },
+    { "id": "linux-rpm", "os": "linux", "arch": "x64", "url": "https://aloboss.app/download/AloBoss-{version}-1.x86_64.rpm", "published": false },
+    { "id": "linux-appimage", "os": "linux", "arch": "x64", "url": "https://github.com/AloBoss-AI/website/releases/latest/download/AloBoss_{version}_amd64.AppImage", "published": false }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "baseUrl": "https://aloboss.app/",
+  "languages": ["ro", "en", "it", "es"],
+  "fallbackLanguage": "en",
+  "screenshots": {
+    "dashboard": null,
+    "agents": null,
+    "calls": null
+  }
+}

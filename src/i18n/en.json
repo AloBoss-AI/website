@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "htmlLang": "en",
+    "ogLocale": "en_US",
+    "langName": "English",
+    "title": "AloBoss — the voice agent that answers your business phone",
+    "description": "AloBoss is a desktop app for macOS, Windows and Linux that answers the phone for you: it listens to the caller, understands what they need and replies out loud. It runs on your computer with your own keys, and every stage can be cloud or local.",
+    "ogTitle": "AloBoss — it answers the phone so you don't have to",
+    "ogDescription": "A voice agent that runs on your computer, with your own keys. It listens, thinks and speaks — in the cloud or locally, your choice."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "label": "Navigation",
+    "how": "How it works",
+    "features": "Features",
+    "screens": "Screens",
+    "privacy": "Privacy",
+    "download": "Download",
+    "language": "Language",
+    "home": "AloBoss, top of the page"
+  },
+  "hero": {
+    "eyebrow": "A voice agent for your business line",
+    "title": "It answers the phone <em>so you don't have to</em>.",
+    "lead": "AloBoss listens to the caller, works out what they need, looks things up in your documents and systems, and answers in a natural voice. It runs on your own computer, with your own keys.",
+    "ctaFor": "Download for {os}",
+    "ctaGeneric": "Download AloBoss",
+    "ctaHow": "See how it works",
+    "points": [
+      "macOS, Windows and Linux",
+      "Every stage cloud or local",
+      "English, Romanian, Italian, Spanish"
+    ],
+    "shotAlt": "Illustration: a call to a salon, with the caller's and the agent's lines and the tool used to check availability.",
+    "demo": {
+      "label": "Example call",
+      "line": "Lila Salon · line +1 555 010 0200",
+      "inCall": "● On a call · 00:24",
+      "number": "+1 555 010 0662",
+      "client": "Caller",
+      "robot": "Bot",
+      "caller": "Hi, do you have anything Saturday morning for a haircut?",
+      "tool": "check_availability · Saturday",
+      "agent": "Yes, 10:30 is free. Shall I book it under your name?"
+    }
+  },
+  "how": {
+    "kicker": "How it works",
+    "title": "Three stages. You pick each one.",
+    "lead": "Every call takes the same path. For each stage you choose a cloud provider, with your own key, or a model that runs right on your computer.",
+    "diagramLabel": "How a call flows through AloBoss",
+    "call": {
+      "name": "The call",
+      "text": "Someone dials your business number."
+    },
+    "back": {
+      "name": "The caller",
+      "text": "Hears the answer, and the conversation goes on."
+    },
+    "stages": [
+      {
+        "verb": "Listens",
+        "name": "Transcription",
+        "text": "The caller's speech becomes text. Background noise (fans, traffic, doors) is ignored.",
+        "local": "Whisper",
+        "cloud": "OpenAI, Deepgram, Groq, Gemini, Gladia, Soniox…"
+      },
+      {
+        "verb": "Thinks",
+        "name": "Language model",
+        "text": "Understands the request, follows your instructions and uses tools: it looks up, checks, transfers.",
+        "local": "Ollama, LM Studio",
+        "cloud": "OpenAI, Anthropic, Gemini, Groq, DeepSeek, ChatGPT plan"
+      },
+      {
+        "verb": "Speaks",
+        "name": "Voice",
+        "text": "The reply is spoken sentence by sentence, so the caller isn't left waiting.",
+        "local": "Piper, Supertonic, Kokoro",
+        "cloud": "ElevenLabs, Cartesia, Azure Speech, OpenAI, Gemini…"
+      }
+    ],
+    "localLabel": "Local",
+    "cloudLabel": "Cloud",
+    "note": "Before you put it on a real number, try it in the app: talk to it through your microphone or type to it in a chat."
+  },
+  "features": {
+    "kicker": "Features",
+    "title": "Everything a phone line needs to never go unanswered.",
+    "lead": "In plain business terms: what the agent does, and what you get back.",
+    "groups": [
+      {
+        "icon": "phone",
+        "title": "Your numbers, answered by your agent",
+        "text": "Connect the number you already have and choose which agent picks up.",
+        "items": [
+          "Twilio, Telnyx, Zadarma or any SIP account: your office PBX (Asterisk, FreePBX) or your carrier.",
+          "Over SIP the app registers on its own: no public address, tunnel or open port.",
+          "Business hours on every number; outside them, calls go to a fallback number or stay with your PBX."
+        ]
+      },
+      {
+        "icon": "chip",
+        "title": "The models you want",
+        "text": "You're not tied to one provider. Swap the model for any stage whenever you like.",
+        "items": [
+          "In the cloud, with your own keys: OpenAI, Anthropic, Google Gemini, Groq, DeepSeek, Deepgram, ElevenLabs and more.",
+          "A ChatGPT Plus or Pro plan can cover the “Thinks” stage.",
+          "Local and free: Whisper, Ollama or LM Studio, Piper, Supertonic and Kokoro voices. If a cloud stage fails, the agent can fall back to the local one."
+        ]
+      },
+      {
+        "icon": "tool",
+        "title": "Tools: it gets things done, not just talks",
+        "text": "You grant access only to what you choose, one tool at a time.",
+        "items": [
+          "HTTP webhooks into your own systems: check availability, log a request.",
+          "MCP servers (calendar, CRM, files): switch each tool on individually.",
+          "Search your documents (PDF, DOCX, TXT, CSV, MD, links), transfer the call to a colleague, or end it politely."
+        ]
+      },
+      {
+        "icon": "globe",
+        "title": "Four languages, one agent",
+        "text": "English, Romanian, Italian and Spanish.",
+        "items": [
+          "The agent starts in its main language and switches when the caller speaks another one or asks for it.",
+          "Per language: its own voice, transcription, greeting and, if you like, its own instructions.",
+          "The app itself is available in the same four languages."
+        ]
+      },
+      {
+        "icon": "memory",
+        "title": "It remembers who called",
+        "text": "When the same number calls back, the agent knows what was said last time.",
+        "items": [
+          "It gets a summary of that number's recent calls, including anything left unresolved.",
+          "By default the last 24 hours and up to 5 calls, with the same agent only; adjustable, or off.",
+          "One number's history never reaches another number; withheld numbers match nothing."
+        ]
+      },
+      {
+        "icon": "list",
+        "title": "History with a summary and a verdict",
+        "text": "See what happened on every call without listening to all of it.",
+        "items": [
+          "Transcript, recording, summary and the details pulled from the conversation.",
+          "A verdict on each call — achieved, partial or not achieved — with the reason.",
+          "Search and filters; costs are worked out from the rates you enter."
+        ]
+      },
+      {
+        "icon": "spark",
+        "title": "What happens after the call",
+        "text": "The work doesn't stop when the caller hangs up.",
+        "items": [
+          "A model reads the conversation and does what you wrote, using only the tools you allow.",
+          "An end-of-call webhook with the transcript, summary, extracted details, duration and cost — only the fields you tick.",
+          "Try it first on an earlier call, as a dry run."
+        ]
+      },
+      {
+        "icon": "bell",
+        "title": "When something breaks, you hear about it",
+        "text": "A silent agent is worse than none at all.",
+        "items": [
+          "Alerts via Telegram or text message when calls fail: an expired key, no credit left, a provider down.",
+          "If the agent can't handle a call, it's forwarded to your phone.",
+          "Once the problem clears, you get an “It's fixed” message."
+        ]
+      },
+      {
+        "icon": "export",
+        "title": "Your data travels with you",
+        "text": "What you build in AloBoss doesn't stay locked inside it.",
+        "items": [
+          "Export calls to CSV, with the filters you've set.",
+          "A single backup file with your agents, numbers, documents and settings, for another computer.",
+          "Optionally with keys and passwords included, encrypted with a password you choose."
+        ]
+      }
+    ]
+  },
+  "screens": {
+    "kicker": "Screens",
+    "title": "Everything in plain sight.",
+    "lead": "Faithful illustrations of the app's screens, with made-up businesses and data.",
+    "tabsLabel": "App screens",
+    "dashboard": {
+      "tab": "Live dashboard",
+      "caption": "Live dashboard: the call in progress with its live transcript, the active agents and today's timeline.",
+      "alt": "Illustration of the Live dashboard: a call in progress, the active agents and today's calls."
+    },
+    "agents": {
+      "tab": "Agents",
+      "caption": "Agents: each one with its own instructions, number and models for Listens, Thinks and Speaks.",
+      "alt": "Illustration of the Agents screen: cards for four agents from different businesses, with the models they use."
+    },
+    "calls": {
+      "tab": "Call history",
+      "caption": "Call history: result, duration and cost for every call, with search across transcripts.",
+      "alt": "Illustration of the Call history screen: a table of calls with the agent, result, duration and cost."
+    },
+    "disclaimer": "Illustrations of the interface. The businesses, numbers and conversations are made up."
+  },
+  "privacy": {
+    "kicker": "Privacy",
+    "title": "You decide where your calls go.",
+    "lead": "AloBoss has no server of its own that your calls pass through. The app runs on your computer and talks directly to the providers you choose.",
+    "stays": {
+      "title": "Stays on your computer",
+      "items": [
+        "Agents, settings, call history, transcripts, recordings and documents, in a local database.",
+        "API keys and passwords, in your operating system's credential store.",
+        "The work of local models: when every stage is local, transcription, replies and voice all happen on your computer."
+      ]
+    },
+    "leaves": {
+      "title": "Goes only where you send it",
+      "items": [
+        "The audio and text of the conversation, to the cloud providers you pick for each stage.",
+        "The call itself goes through your phone provider (Twilio, Telnyx, Zadarma or your SIP carrier), even with every stage local.",
+        "Whatever your webhooks, MCP servers and after-call actions send, to the addresses you configure."
+      ]
+    },
+    "note": "Each provider has its own data rules; read the ones for the providers you use. In the app you can mask sensitive data in transcripts, turn recording off and choose how long calls are kept."
+  },
+  "download": {
+    "kicker": "Download",
+    "title": "Install AloBoss on your computer.",
+    "lead": "Pick the installer for your system. Every version is listed here.",
+    "recommended": "Recommended for you",
+    "detected": "Looks like you're on {os}.",
+    "detectedArm": "Looks like you're on a Mac with Apple Silicon.",
+    "detectedIntel": "Looks like you're on a Mac with an Intel processor.",
+    "macUnsure": "Not sure which processor your Mac has? Apple menu → About This Mac: if it says “Chip”, it's Apple Silicon; if it says “Processor” with Intel, pick the Intel version.",
+    "mobile": "AloBoss is a desktop app. Open this page on a Mac, Windows or Linux computer to install it.",
+    "unknown": "Pick the version for your system below.",
+    "allTitle": "All versions",
+    "version": "Version {version}",
+    "soon": "Coming soon",
+    "soonTitle": "This installer isn't published yet",
+    "get": "Download",
+    "noneYet": "The installers aren't published yet. Check back soon.",
+    "loadError": "The list of installers couldn't be loaded. Reload the page.",
+    "variants": {
+      "mac-arm64": {
+        "os": "macOS",
+        "name": "Apple Silicon",
+        "hint": "Mac with an M1 chip or newer"
+      },
+      "mac-x64": {
+        "os": "macOS",
+        "name": "Intel",
+        "hint": "Mac with an Intel processor"
+      },
+      "win-x64": {
+        "os": "Windows",
+        "name": "x64",
+        "hint": "Installer"
+      },
+      "linux-deb": {
+        "os": "Linux",
+        "name": ".deb",
+        "hint": "Ubuntu, Debian, Linux Mint"
+      },
+      "linux-rpm": {
+        "os": "Linux",
+        "name": ".rpm",
+        "hint": "Fedora"
+      },
+      "linux-appimage": {
+        "os": "Linux",
+        "name": ".AppImage",
+        "hint": "Other distributions, no install"
+      }
+    },
+    "osNames": {
+      "mac": "macOS",
+      "win": "Windows",
+      "linux": "Linux"
+    },
+    "unsigned": {
+      "title": "Opening it the first time",
+      "lead": "The installers aren't digitally signed yet, so macOS and Windows show a warning the first time. That's expected; here's how to get past it.",
+      "mac": {
+        "title": "macOS",
+        "steps": [
+          "Open the .dmg file and drag AloBoss into Applications.",
+          "In Applications, Control-click (or right-click) AloBoss → Open, then confirm with Open.",
+          "If there's no Open button: System Settings → Privacy & Security → “Open Anyway”, next to the message about AloBoss."
+        ]
+      },
+      "win": {
+        "title": "Windows",
+        "steps": [
+          "Run the .exe installer.",
+          "If you see “Windows protected your PC”, click More info.",
+          "Then click Run anyway and follow the installer."
+        ]
+      },
+      "linux": {
+        "title": "Linux",
+        "steps": [
+          ".deb: <code>sudo apt install ./AloBoss_*.deb</code>",
+          ".rpm: <code>sudo dnf install ./AloBoss-*.rpm</code>",
+          ".AppImage: make the file executable (<code>chmod +x</code>) and run it."
+        ]
+      }
+    },
+    "reqs": {
+      "title": "System requirements",
+      "items": [
+        "<strong>macOS</strong> 11 Big Sur or later, on Apple Silicon or Intel. On Intel, local transcription runs on the processor.",
+        "<strong>Windows</strong> 11, 64-bit.",
+        "<strong>Linux</strong> 64-bit: Ubuntu 22.04 or later, Debian 12, Linux Mint 21, Fedora 38 or later.",
+        "On Windows, Linux and Intel Macs: a processor with AVX2 (Intel or AMD from roughly the last 10 years).",
+        "An internet connection for calls and cloud providers; disk space for any local models you download. For a local language model, install Ollama or LM Studio separately.",
+        "The agent answers while the app is open on your computer. For the rest of the time, set a fallback number."
+      ]
+    }
+  },
+  "footer": {
+    "tagline": "The voice agent that answers your business phone.",
+    "madeBy": "Made by",
+    "languages": "Languages"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This address doesn't match any page on this site.",
+    "back": "Back to the home page"
+  },
+  "mock": {
+    "nav": {
+      "dashboard": "Live dashboard",
+      "agents": "Agents",
+      "calls": "Call history",
+      "numbers": "Numbers & SIP",
+      "knowledge": "Knowledge",
+      "engines": "AI engines",
+      "localModels": "Local models",
+      "providers": "Cloud providers",
+      "system": "System",
+      "settings": "Settings"
+    },
+    "modes": {
+      "hybrid": "Hybrid",
+      "local": "Local",
+      "cloud": "Cloud"
+    },
+    "outcomes": {
+      "achieved": "Achieved",
+      "partial": "Partial",
+      "not_achieved": "Not achieved"
+    },
+    "dashboard": {
+      "subtitle": "Thursday, December 10 · 4 numbers connected",
+      "takeCalls": "Take calls",
+      "inCall": "● On a call · 01:42",
+      "agentLine": "Arbor Clinic Front Desk · line +1 555 010 0100",
+      "number": "+1 555 010 0418",
+      "again": "2nd call today from this number",
+      "client": "Caller:",
+      "quote": "“I'd like an appointment Thursday afternoon, if there's still a slot.”",
+      "listen": "Listen",
+      "hangup": "Hang up",
+      "activeAgents": "Active agents",
+      "newAgent": "New agent",
+      "today": "Today",
+      "calls": "calls",
+      "resolved": "achieved",
+      "cost": "cost",
+      "callsToday": "{n} calls",
+      "timeline": [
+        {
+          "time": "11:52",
+          "outcome": "achieved",
+          "text": "Achieved · Order: two pizzas, delivery at 1 pm",
+          "sub": "Forno Pizzeria Orders · 2m 14s"
+        },
+        {
+          "time": "11:31",
+          "outcome": "partial",
+          "text": "Partial · Asking about a 3-bedroom apartment",
+          "sub": "Casa Nova Realty · 3m 05s"
+        },
+        {
+          "time": "10:47",
+          "outcome": "achieved",
+          "text": "Achieved · Haircut booked, Saturday 10:30",
+          "sub": "Lila Salon · 1m 38s"
+        }
+      ],
+      "costValue": "$2.41"
+    },
+    "agents": {
+      "title": "Agents",
+      "subtitle": "Each agent has its own prompt, engine and phone number",
+      "search": "Search agents…",
+      "all": "All",
+      "active": "● Active",
+      "paused": "● Paused",
+      "edit": "Edit",
+      "test": "Test call",
+      "callsToday": "calls today",
+      "list": [
+        {
+          "name": "Arbor Clinic Front Desk",
+          "initials": "AC",
+          "color": "#2563eb",
+          "mode": "hybrid",
+          "status": "active",
+          "desc": "Books and moves appointments, answers questions about services and hours.",
+          "number": "+1 555 010 0100",
+          "calls": 14
+        },
+        {
+          "name": "Lila Salon",
+          "initials": "LS",
+          "color": "#db2777",
+          "mode": "local",
+          "status": "active",
+          "desc": "Books haircuts, coloring and manicures; sends the confirmation.",
+          "number": "+1 555 010 0200",
+          "calls": 9
+        },
+        {
+          "name": "Forno Pizzeria Orders",
+          "initials": "FP",
+          "color": "#ea580c",
+          "mode": "cloud",
+          "status": "active",
+          "desc": "Takes delivery orders and says how long they'll take.",
+          "number": "+1 555 010 0300",
+          "calls": 23
+        },
+        {
+          "name": "Delta Auto Service",
+          "initials": "DA",
+          "color": "#0d9488",
+          "mode": "hybrid",
+          "status": "paused",
+          "desc": "Gives repair status updates and books service appointments.",
+          "number": "+1 555 010 0400",
+          "calls": 0
+        }
+      ]
+    },
+    "calls": {
+      "title": "Call history",
+      "subtitle": "61 today · 1,284 in the last 30 days",
+      "export": "Export CSV",
+      "search": "Number, ID or transcript text…",
+      "viewPeople": "By person",
+      "viewCalls": "All calls",
+      "cols": {
+        "number": "Number",
+        "agent": "Agent",
+        "engine": "Engine",
+        "result": "Result",
+        "duration": "Duration",
+        "cost": "Cost",
+        "date": "Date"
+      },
+      "rows": [
+        {
+          "number": "+1 555 010 0418",
+          "agent": "Arbor Clinic Front Desk",
+          "mode": "hybrid",
+          "outcome": "achieved",
+          "reason": "Booked Thursday, 4:30 pm",
+          "duration": "2m 51s",
+          "cost": "$0.062",
+          "date": "today, 12:04"
+        },
+        {
+          "number": "+1 555 010 0977",
+          "agent": "Forno Pizzeria Orders",
+          "mode": "cloud",
+          "outcome": "achieved",
+          "reason": "Order confirmed",
+          "duration": "2m 14s",
+          "cost": "$0.094",
+          "date": "today, 11:52"
+        },
+        {
+          "number": "+1 555 010 0235",
+          "agent": "Casa Nova Realty",
+          "mode": "cloud",
+          "outcome": "partial",
+          "reason": "Will call back with a budget",
+          "duration": "3m 05s",
+          "cost": "$0.12",
+          "date": "today, 11:31"
+        },
+        {
+          "number": "+1 555 010 0662",
+          "agent": "Lila Salon",
+          "mode": "local",
+          "outcome": "achieved",
+          "reason": "Booked Saturday",
+          "duration": "1m 38s",
+          "cost": "—",
+          "date": "today, 10:47"
+        },
+        {
+          "number": "+1 555 010 0140",
+          "agent": "Delta Auto Service",
+          "mode": "hybrid",
+          "outcome": "not_achieved",
+          "reason": "Asked for a person",
+          "duration": "52s",
+          "cost": "$0.021",
+          "date": "yesterday, 17:20"
+        }
+      ]
+    }
+  }
+}

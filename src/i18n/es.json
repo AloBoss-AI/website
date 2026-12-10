@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "htmlLang": "es",
+    "ogLocale": "es_ES",
+    "langName": "Español",
+    "title": "AloBoss — el agente de voz que atiende el teléfono de tu negocio",
+    "description": "AloBoss es una aplicación para macOS, Windows y Linux que atiende el teléfono por ti: escucha a quien llama, entiende lo que necesita y le responde de viva voz. Se ejecuta en tu ordenador, con tus propias claves; cada fase puede ir en la nube o en local.",
+    "ogTitle": "AloBoss — atiende el teléfono por ti",
+    "ogDescription": "Un agente de voz que se ejecuta en tu ordenador, con tus claves. Escucha, piensa y habla: en la nube o en local, como tú elijas."
+  },
+  "nav": {
+    "skip": "Saltar al contenido",
+    "label": "Navegación",
+    "how": "Cómo funciona",
+    "features": "Funciones",
+    "screens": "Pantallas",
+    "privacy": "Privacidad",
+    "download": "Descargar",
+    "language": "Idioma",
+    "home": "AloBoss, inicio de la página"
+  },
+  "hero": {
+    "eyebrow": "Un agente de voz para el teléfono de tu negocio",
+    "title": "Atiende el teléfono <em>por ti</em>.",
+    "lead": "AloBoss escucha a quien llama, entiende qué necesita, busca lo que haga falta en tus documentos y tus sistemas y le contesta con una voz natural. Se ejecuta en tu propio ordenador, con tus claves.",
+    "ctaFor": "Descargar para {os}",
+    "ctaGeneric": "Descargar AloBoss",
+    "ctaHow": "Mira cómo funciona",
+    "points": [
+      "macOS, Windows y Linux",
+      "Cada fase en la nube o en local",
+      "Español, inglés, italiano, rumano"
+    ],
+    "shotAlt": "Ilustración: una llamada a un salón, con las frases de quien llama y del agente y la herramienta usada para comprobar la disponibilidad.",
+    "demo": {
+      "label": "Ejemplo de llamada",
+      "line": "Salón Lila · línea +34 930 000 200",
+      "inCall": "● En llamada · 00:24",
+      "number": "+34 600 000 662",
+      "client": "Llamante",
+      "robot": "Bot",
+      "caller": "Hola, ¿tenéis hueco el sábado por la mañana para cortarme el pelo?",
+      "tool": "comprobar_disponibilidad · sábado",
+      "agent": "Sí, a las 10:30 está libre. ¿Se lo reservo a su nombre?"
+    }
+  },
+  "how": {
+    "kicker": "Cómo funciona",
+    "title": "Tres fases. Tú eliges cada una.",
+    "lead": "Todas las llamadas siguen el mismo camino. En cada fase eliges un proveedor en la nube, con tu propia clave, o un modelo que se ejecuta en tu ordenador.",
+    "diagramLabel": "El recorrido de una llamada en AloBoss",
+    "call": {
+      "name": "La llamada",
+      "text": "Alguien marca el número de tu negocio."
+    },
+    "back": {
+      "name": "Quien llama",
+      "text": "Oye la respuesta y la conversación sigue."
+    },
+    "stages": [
+      {
+        "verb": "Escucha",
+        "name": "Transcripción",
+        "text": "La voz de quien llama se convierte en texto. El ruido de fondo (ventiladores, tráfico, puertas) se ignora.",
+        "local": "Whisper",
+        "cloud": "OpenAI, Deepgram, Groq, Gemini, Gladia, Soniox…"
+      },
+      {
+        "verb": "Piensa",
+        "name": "Modelo de lenguaje",
+        "text": "Entiende la petición, sigue tus instrucciones y usa herramientas: busca, comprueba, transfiere.",
+        "local": "Ollama, LM Studio",
+        "cloud": "OpenAI, Anthropic, Gemini, Groq, DeepSeek, suscripción de ChatGPT"
+      },
+      {
+        "verb": "Habla",
+        "name": "Voz",
+        "text": "La respuesta se pronuncia frase a frase, para que quien llama no se quede esperando.",
+        "local": "Piper, Supertonic, Kokoro",
+        "cloud": "ElevenLabs, Cartesia, Azure Speech, OpenAI, Gemini…"
+      }
+    ],
+    "localLabel": "Local",
+    "cloudLabel": "Nube",
+    "note": "Antes de ponerlo en un número real, lo pruebas en la aplicación: le hablas por el micrófono o le escribes en un chat."
+  },
+  "features": {
+    "kicker": "Funciones",
+    "title": "Todo lo que necesita un teléfono que nunca se queda sin contestar.",
+    "lead": "Contado para quien tiene un negocio: qué hace el agente y qué recibes tú.",
+    "groups": [
+      {
+        "icon": "phone",
+        "title": "Tus números, atendidos por tu agente",
+        "text": "Conectas el número que ya tienes y eliges qué agente contesta.",
+        "items": [
+          "Twilio, Telnyx, Zadarma o cualquier cuenta SIP: la centralita de tu oficina (Asterisk, FreePBX) o tu operador.",
+          "Por SIP, la aplicación se registra sola: sin dirección pública, túnel ni puertos abiertos.",
+          "Horario en cada número; fuera de él, la llamada va a un número de reserva o se queda en tu centralita."
+        ]
+      },
+      {
+        "icon": "chip",
+        "title": "Los modelos que tú quieras",
+        "text": "No dependes de un único proveedor. Cambias el modelo de cualquier fase cuando quieras.",
+        "items": [
+          "En la nube, con tus claves: OpenAI, Anthropic, Google Gemini, Groq, DeepSeek, Deepgram, ElevenLabs y otros.",
+          "Una suscripción de ChatGPT Plus o Pro puede cubrir la fase «Piensa».",
+          "En local y gratis: Whisper, Ollama o LM Studio, voces de Piper, Supertonic y Kokoro. Si una fase en la nube falla, el agente puede pasar a la local."
+        ]
+      },
+      {
+        "icon": "tool",
+        "title": "Herramientas: no solo habla, también actúa",
+        "text": "Le das acceso solo a lo que tú decides, herramienta a herramienta.",
+        "items": [
+          "Webhooks HTTP hacia tus sistemas: comprobar una disponibilidad, registrar una solicitud.",
+          "Servidores MCP (calendario, CRM, archivos): activas cada herramienta por separado.",
+          "Busca en tus documentos (PDF, DOCX, TXT, CSV, MD, enlaces), transfiere la llamada a un compañero o la cierra con educación."
+        ]
+      },
+      {
+        "icon": "globe",
+        "title": "Cuatro idiomas, un solo agente",
+        "text": "Español, inglés, italiano y rumano.",
+        "items": [
+          "El agente empieza en su idioma principal y cambia al de quien llama cuando lo oye o se lo piden.",
+          "En cada idioma: su propia voz, transcripción y saludo y, si quieres, sus propias instrucciones.",
+          "La aplicación también está en esos cuatro idiomas."
+        ]
+      },
+      {
+        "icon": "memory",
+        "title": "Recuerda quién ha llamado",
+        "text": "Cuando vuelve a llamar el mismo número, el agente sabe de qué se habló la última vez.",
+        "items": [
+          "Recibe un resumen de las llamadas recientes de ese número, con lo que quedó pendiente.",
+          "Por defecto, las últimas 24 horas y hasta 5 llamadas, solo con el mismo agente; ajustable o desactivable.",
+          "El historial de un número nunca llega a otro número; los números ocultos no coinciden con nada."
+        ]
+      },
+      {
+        "icon": "list",
+        "title": "Historial con resumen y veredicto",
+        "text": "Sabes qué pasó en cada llamada sin escucharla entera.",
+        "items": [
+          "Transcripción, grabación, resumen y los datos extraídos de la conversación.",
+          "Un veredicto en cada llamada —lograda, parcial o no lograda— con el motivo.",
+          "Búsqueda y filtros; el coste se calcula con las tarifas que tú introduces."
+        ]
+      },
+      {
+        "icon": "spark",
+        "title": "Lo que pasa después de la llamada",
+        "text": "El trabajo no acaba cuando se cuelga.",
+        "items": [
+          "Un modelo lee la conversación y hace lo que le has escrito, con las herramientas que le permitas.",
+          "Un webhook al final con la transcripción, el resumen, los datos extraídos, la duración y el coste: solo los campos que marques.",
+          "Lo pruebas primero con una llamada anterior, en modo simulación."
+        ]
+      },
+      {
+        "icon": "bell",
+        "title": "Si algo falla, te enteras",
+        "text": "Un agente mudo es peor que no tener ninguno.",
+        "items": [
+          "Avisos por Telegram o SMS cuando fallan las llamadas: una clave caducada, sin saldo, un proveedor caído.",
+          "Si el agente no puede atender una llamada, la desvía a tu teléfono.",
+          "Cuando el problema desaparece, recibes «Resuelto»."
+        ]
+      },
+      {
+        "icon": "export",
+        "title": "Tus datos van contigo",
+        "text": "Lo que montas en AloBoss no se queda encerrado ahí.",
+        "items": [
+          "Exportación de las llamadas a CSV, con los filtros que elijas.",
+          "Un único archivo de copia con tus agentes, números, documentos y ajustes, para otro ordenador.",
+          "Si quieres, con las claves y contraseñas incluidas, cifrado con una contraseña que eliges tú."
+        ]
+      }
+    ]
+  },
+  "screens": {
+    "kicker": "Pantallas",
+    "title": "Todo a la vista.",
+    "lead": "Ilustraciones fieles de las pantallas de la aplicación, con negocios y datos inventados.",
+    "tabsLabel": "Pantallas de la aplicación",
+    "dashboard": {
+      "tab": "Panel en directo",
+      "caption": "Panel en directo: la llamada en curso con su transcripción en tiempo real, los agentes activos y la cronología del día.",
+      "alt": "Ilustración del Panel en directo: una llamada en curso, los agentes activos y las llamadas de hoy."
+    },
+    "agents": {
+      "tab": "Agentes",
+      "caption": "Agentes: cada uno con sus instrucciones, su número y sus modelos para Escucha, Piensa y Habla.",
+      "alt": "Ilustración de la pantalla Agentes: las tarjetas de cuatro agentes de negocios distintos, con los modelos que usan."
+    },
+    "calls": {
+      "tab": "Historial de llamadas",
+      "caption": "Historial de llamadas: resultado, duración y coste de cada llamada, con búsqueda en las transcripciones.",
+      "alt": "Ilustración del Historial de llamadas: una tabla de llamadas con el agente, el resultado, la duración y el coste."
+    },
+    "disclaimer": "Ilustraciones de la interfaz. Los negocios, números y conversaciones son inventados."
+  },
+  "privacy": {
+    "kicker": "Privacidad",
+    "title": "Tú decides por dónde pasan tus llamadas.",
+    "lead": "AloBoss no tiene un servidor propio por el que pasen tus llamadas. La aplicación se ejecuta en tu ordenador y habla directamente con los proveedores que elijas.",
+    "stays": {
+      "title": "Se queda en tu ordenador",
+      "items": [
+        "Agentes, ajustes, historial, transcripciones, grabaciones y documentos, en una base de datos local.",
+        "Las claves API y las contraseñas, en el almacén de credenciales del sistema.",
+        "El trabajo de los modelos locales: si todas las fases son locales, la transcripción, las respuestas y la voz se hacen en tu ordenador."
+      ]
+    },
+    "leaves": {
+      "title": "Sale solo hacia donde tú elijas",
+      "items": [
+        "El audio y el texto de la conversación, hacia los proveedores en la nube que elijas para cada fase.",
+        "La llamada en sí pasa por tu operador telefónico (Twilio, Telnyx, Zadarma o tu operador SIP), aunque todas las fases sean locales.",
+        "Lo que envíen tus webhooks, servidores MCP y acciones posteriores a la llamada, a las direcciones que configures."
+      ]
+    },
+    "note": "Cada proveedor tiene sus propias reglas sobre los datos; lee las de los que uses. En la aplicación puedes ocultar los datos sensibles de las transcripciones, desactivar la grabación y elegir cuánto tiempo se guardan las llamadas."
+  },
+  "download": {
+    "kicker": "Descargar",
+    "title": "Instala AloBoss en tu ordenador.",
+    "lead": "Elige el instalador para tu sistema. Aquí tienes todas las versiones.",
+    "recommended": "Recomendado para ti",
+    "detected": "Parece que usas {os}.",
+    "detectedArm": "Parece que usas un Mac con Apple Silicon.",
+    "detectedIntel": "Parece que usas un Mac con procesador Intel.",
+    "macUnsure": "¿No sabes qué procesador tiene tu Mac? Menú Apple → Acerca de este Mac: si pone «Chip», es Apple Silicon; si pone «Procesador» Intel, elige la versión Intel.",
+    "mobile": "AloBoss es una aplicación de escritorio. Abre esta página en un Mac, un PC con Windows o Linux para instalarla.",
+    "unknown": "Elige abajo la versión para tu sistema.",
+    "allTitle": "Todas las versiones",
+    "version": "Versión {version}",
+    "soon": "Muy pronto",
+    "soonTitle": "Este instalador aún no está publicado",
+    "get": "Descargar",
+    "noneYet": "Los instaladores aún no están publicados. Vuelve pronto.",
+    "loadError": "No se ha podido cargar la lista de instaladores. Recarga la página.",
+    "variants": {
+      "mac-arm64": {
+        "os": "macOS",
+        "name": "Apple Silicon",
+        "hint": "Mac con chip M1 o posterior"
+      },
+      "mac-x64": {
+        "os": "macOS",
+        "name": "Intel",
+        "hint": "Mac con procesador Intel"
+      },
+      "win-x64": {
+        "os": "Windows",
+        "name": "x64",
+        "hint": "Instalador"
+      },
+      "linux-deb": {
+        "os": "Linux",
+        "name": ".deb",
+        "hint": "Ubuntu, Debian, Linux Mint"
+      },
+      "linux-rpm": {
+        "os": "Linux",
+        "name": ".rpm",
+        "hint": "Fedora"
+      },
+      "linux-appimage": {
+        "os": "Linux",
+        "name": ".AppImage",
+        "hint": "Otras distribuciones, sin instalar"
+      }
+    },
+    "osNames": {
+      "mac": "macOS",
+      "win": "Windows",
+      "linux": "Linux"
+    },
+    "unsigned": {
+      "title": "La primera vez que lo abras",
+      "lead": "Los instaladores aún no llevan firma digital, así que macOS y Windows muestran un aviso en el primer arranque. Es lo esperado; así te lo saltas.",
+      "mac": {
+        "title": "macOS",
+        "steps": [
+          "Abre el archivo .dmg y arrastra AloBoss a Aplicaciones.",
+          "En Aplicaciones, haz Control-clic (o clic derecho) en AloBoss → Abrir y confirma con Abrir.",
+          "Si no aparece el botón Abrir: Ajustes del Sistema → Privacidad y seguridad → «Abrir igualmente», junto al mensaje sobre AloBoss."
+        ]
+      },
+      "win": {
+        "title": "Windows",
+        "steps": [
+          "Ejecuta el instalador .exe.",
+          "Si aparece «Windows protegió su PC», haz clic en Más información.",
+          "Después, en Ejecutar de todas formas, y sigue el instalador."
+        ]
+      },
+      "linux": {
+        "title": "Linux",
+        "steps": [
+          ".deb: <code>sudo apt install ./AloBoss_*.deb</code>",
+          ".rpm: <code>sudo dnf install ./AloBoss-*.rpm</code>",
+          ".AppImage: haz el archivo ejecutable (<code>chmod +x</code>) y ábrelo."
+        ]
+      }
+    },
+    "reqs": {
+      "title": "Requisitos del sistema",
+      "items": [
+        "<strong>macOS</strong> 11 Big Sur o posterior, con Apple Silicon o Intel. En Intel, la transcripción local usa el procesador.",
+        "<strong>Windows</strong> 11, 64 bits.",
+        "<strong>Linux</strong> de 64 bits: Ubuntu 22.04 o posterior, Debian 12, Linux Mint 21, Fedora 38 o posterior.",
+        "En Windows, Linux y Mac con Intel: procesador con AVX2 (Intel o AMD de los últimos 10 años, aproximadamente).",
+        "Conexión a internet para las llamadas y los proveedores en la nube; espacio en disco para los modelos locales que descargues. Para un modelo de lenguaje local, instala aparte Ollama o LM Studio.",
+        "El agente contesta mientras la aplicación esté abierta en tu ordenador. Para el resto del tiempo, configura un número de reserva."
+      ]
+    }
+  },
+  "footer": {
+    "tagline": "El agente de voz que atiende el teléfono de tu negocio.",
+    "madeBy": "Creado por",
+    "languages": "Idiomas"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "text": "Esta dirección no corresponde a ninguna página de este sitio.",
+    "back": "Volver a la página principal"
+  },
+  "mock": {
+    "nav": {
+      "dashboard": "Panel en directo",
+      "agents": "Agentes",
+      "calls": "Historial de llamadas",
+      "numbers": "Números y SIP",
+      "knowledge": "Conocimiento",
+      "engines": "Motores de IA",
+      "localModels": "Modelos locales",
+      "providers": "Proveedores en la nube",
+      "system": "Sistema",
+      "settings": "Ajustes"
+    },
+    "modes": {
+      "hybrid": "Híbrido",
+      "local": "Local",
+      "cloud": "Nube"
+    },
+    "outcomes": {
+      "achieved": "Lograda",
+      "partial": "Parcial",
+      "not_achieved": "No lograda"
+    },
+    "dashboard": {
+      "subtitle": "jueves, 10 de diciembre · 4 números conectados",
+      "takeCalls": "Recibir llamadas",
+      "inCall": "● En llamada · 01:42",
+      "agentLine": "Recepción Clínica Arbor · línea +34 910 000 100",
+      "number": "+34 600 000 418",
+      "again": "2.ª llamada hoy desde este número",
+      "client": "Llamante:",
+      "quote": "«Quería una cita el jueves por la tarde, si queda hueco.»",
+      "listen": "Escuchar",
+      "hangup": "Colgar",
+      "activeAgents": "Agentes activos",
+      "newAgent": "Nuevo agente",
+      "today": "Hoy",
+      "calls": "llamadas",
+      "resolved": "logradas",
+      "cost": "coste",
+      "callsToday": "{n} llamadas",
+      "timeline": [
+        {
+          "time": "11:52",
+          "outcome": "achieved",
+          "text": "Lograda · Pedido: dos pizzas, entrega a las 13:00",
+          "sub": "Pedidos Pizzería Forno · 2m 14s"
+        },
+        {
+          "time": "11:31",
+          "outcome": "partial",
+          "text": "Parcial · Pregunta por un piso de 3 habitaciones",
+          "sub": "Casa Nueva Inmobiliaria · 3m 05s"
+        },
+        {
+          "time": "10:47",
+          "outcome": "achieved",
+          "text": "Lograda · Corte reservado, sábado 10:30",
+          "sub": "Salón Lila · 1m 38s"
+        }
+      ],
+      "costValue": "2,41 $"
+    },
+    "agents": {
+      "title": "Agentes",
+      "subtitle": "Cada agente tiene su propio prompt, motor y número de teléfono",
+      "search": "Buscar agentes…",
+      "all": "Todos",
+      "active": "● Activo",
+      "paused": "● En pausa",
+      "edit": "Editar",
+      "test": "Llamada de prueba",
+      "callsToday": "llamadas hoy",
+      "list": [
+        {
+          "name": "Recepción Clínica Arbor",
+          "initials": "RC",
+          "color": "#2563eb",
+          "mode": "hybrid",
+          "status": "active",
+          "desc": "Da y cambia citas, responde sobre servicios y horarios.",
+          "number": "+34 910 000 100",
+          "calls": 14
+        },
+        {
+          "name": "Salón Lila",
+          "initials": "SL",
+          "color": "#db2777",
+          "mode": "local",
+          "status": "active",
+          "desc": "Reserva cortes, tintes y manicuras; envía la confirmación.",
+          "number": "+34 930 000 200",
+          "calls": 9
+        },
+        {
+          "name": "Pedidos Pizzería Forno",
+          "initials": "PF",
+          "color": "#ea580c",
+          "mode": "cloud",
+          "status": "active",
+          "desc": "Toma pedidos a domicilio y dice cuánto tardarán.",
+          "number": "+34 910 000 300",
+          "calls": 23
+        },
+        {
+          "name": "Taller Delta",
+          "initials": "TD",
+          "color": "#0d9488",
+          "mode": "hybrid",
+          "status": "paused",
+          "desc": "Informa del estado de la reparación y da cita para revisiones.",
+          "number": "+34 930 000 400",
+          "calls": 0
+        }
+      ]
+    },
+    "calls": {
+      "title": "Historial de llamadas",
+      "subtitle": "61 hoy · 1284 en los últimos 30 días",
+      "export": "Exportar CSV",
+      "search": "Número, ID o texto de la transcripción…",
+      "viewPeople": "Por persona",
+      "viewCalls": "Todas",
+      "cols": {
+        "number": "Número",
+        "agent": "Agente",
+        "engine": "Motor",
+        "result": "Resultado",
+        "duration": "Duración",
+        "cost": "Coste",
+        "date": "Fecha"
+      },
+      "rows": [
+        {
+          "number": "+34 600 000 418",
+          "agent": "Recepción Clínica Arbor",
+          "mode": "hybrid",
+          "outcome": "achieved",
+          "reason": "Cita el jueves, 16:30",
+          "duration": "2m 51s",
+          "cost": "0,062 $",
+          "date": "hoy, 12:04"
+        },
+        {
+          "number": "+34 600 000 977",
+          "agent": "Pedidos Pizzería Forno",
+          "mode": "cloud",
+          "outcome": "achieved",
+          "reason": "Pedido confirmado",
+          "duration": "2m 14s",
+          "cost": "0,094 $",
+          "date": "hoy, 11:52"
+        },
+        {
+          "number": "+34 600 000 235",
+          "agent": "Casa Nueva Inmobiliaria",
+          "mode": "cloud",
+          "outcome": "partial",
+          "reason": "Volverá a llamar con un presupuesto",
+          "duration": "3m 05s",
+          "cost": "0,12 $",
+          "date": "hoy, 11:31"
+        },
+        {
+          "number": "+34 600 000 662",
+          "agent": "Salón Lila",
+          "mode": "local",
+          "outcome": "achieved",
+          "reason": "Reserva el sábado",
+          "duration": "1m 38s",
+          "cost": "—",
+          "date": "hoy, 10:47"
+        },
+        {
+          "number": "+34 600 000 140",
+          "agent": "Taller Delta",
+          "mode": "hybrid",
+          "outcome": "not_achieved",
+          "reason": "Pide hablar con una persona",
+          "duration": "52s",
+          "cost": "0,021 $",
+          "date": "ayer, 17:20"
+        }
+      ]
+    }
+  }
+}
